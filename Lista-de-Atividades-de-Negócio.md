@@ -3,4 +3,4 @@
 
 
 ***
-# Administrador da Loja:
+# Administrador da Loja
