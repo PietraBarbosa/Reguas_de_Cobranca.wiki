@@ -19,7 +19,7 @@
 | Identificação  | Notificar Dono da Loja |
 | -------------  | ------------- |
 | Função         | * |
-| Atores         | Administrador da Loja  |
+| Atores         | Sistema  |
 | Pré-condição   |   *  |
 | Pós-condição   |   *  |
 | Fluxo principal| * |
