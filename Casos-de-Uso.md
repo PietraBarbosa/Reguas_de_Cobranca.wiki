@@ -6,7 +6,7 @@
 | Atores         | Administrador da Loja  |
 | Pré-condição   |   *  |
 | Pós-condição   |   *  |
-| Fluxo principal|   *  |
+| Fluxo principal| 1. O cliente/usuário entra é cadastrado no sistema, pois fez uma compra parcelada|
 
 # Checar a Adimplência do Usuário
 
