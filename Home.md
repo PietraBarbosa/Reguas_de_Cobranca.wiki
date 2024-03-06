@@ -10,6 +10,6 @@ Membros do Grupo:
 
 * Pietra Marques Barbosa - 22.121.124-6
 
-* Paolo Prodossimo Lopes - 
+* Paolo Prodossimo Lopes - 22.222.052-7
 
-* Gustavo Sesoko Lemes - 
+* Gustavo Sesoko Lemos - 22.123.064-2
