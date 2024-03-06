@@ -1,5 +1,11 @@
+# Hefesto
 
-![carteira_dinheiro](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/1a7c8949-2e30-4773-bbf3-5278d414bf2d)
+![hefesto](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/2de654a6-3247-44a1-aea3-013bf52c3553)
+
+
+Nós da Hefesto temos como objetivo disponibilizar um software pra gestão de dívidas, cobranças e pagamentos de forma automatizada, trazendo segurança e resultados. Nossa plataforma conta com uma interação entre Loja e Cliente, de forma prática e rápida.
+
+Nosso público alvo são lojas que oferecem produtos com formas de pagamentos parcelados além do cartão de crédito.
 
 
 
