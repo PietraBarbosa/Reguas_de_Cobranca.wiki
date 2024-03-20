@@ -14,8 +14,9 @@
 ![registra cliente 2](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/242e91ef-6bd2-45fc-bfef-ff5755f51a8c)
 ![registra cliente 3](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/4b448eed-3e8c-4657-9ec2-232c1e2674af)
 <br>
-# Checa inadimplentes
-![checar inadimplentes](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/30d1acbe-c2ec-40f3-9177-8a9d01a75148)
+# Checa inadimplentes e Baixa arquivo
+![checar inadimplentes e baixar](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/e3bc358a-1d4c-4cdd-826e-1b45b87ba4bd)
+![checar inadimplencia e baixar 2](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/707450ed-7f83-4ba6-9dbb-562bd7e7260f)
 <br>
 # Gera forma de pagamento
 ![forma de pagamento](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/33f1470e-4f92-491c-81f7-7f7855d347be)
