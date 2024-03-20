@@ -7,6 +7,9 @@
 # Lojista Checa Adimplência do Cliente<br>
 ![engenhariaDeSoftware_Fluxos-checar adimplencia - visao lojista drawio](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/784e57f0-27d4-49bb-a2c1-d1d57400ea29)
 <br>
+# Lojista Cria Réguas de Cobrança<br>
+![engenhariaDeSoftware_Fluxos-criar reguas de cobranca drawio](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/345b36bd-0dd9-4567-b827-06dbadd6611c)
+<br>
 # Hefesto notifica Lojista de pagamentos feitos pelos Clientes<br>
 ![engenhariaDeSoftware_Fluxos-notificar logista drawio](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/932f224a-eb13-4068-8ed0-c7e614a76355)
 <br>
