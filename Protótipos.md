@@ -22,6 +22,6 @@
 ![gera forma de pagamento](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/d927d692-d631-4651-820f-2c7e699e475a)
 <br>
 # Lojista Cria Régua de Cobrança
-![cadastrar regua](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/8009c8ea-2987-48ef-9562-42e13d4d72a0)
-![criar estagio](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/38b74c1e-65e3-4420-83a1-f9ecfede2144)
+![regua telas](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/98cb1c03-bff8-4cf7-9dfc-86b1f37228ff)
+
 
