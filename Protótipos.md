@@ -23,4 +23,5 @@
 <br>
 # Lojista Cria Régua de Cobrança
 ![cadastrar regua](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/8009c8ea-2987-48ef-9562-42e13d4d72a0)
+![criar estagio](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/38b74c1e-65e3-4420-83a1-f9ecfede2144)
 
