@@ -16,3 +16,6 @@
 <br>
 # Checa inadimplentes
 ![checar inadimplentes](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/30d1acbe-c2ec-40f3-9177-8a9d01a75148)
+<br>
+# Gera forma de pagamento
+![forma de pagamento](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/33f1470e-4f92-491c-81f7-7f7855d347be)
