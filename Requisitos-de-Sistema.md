@@ -1,6 +1,17 @@
-# Requisitos Não Funcionais 
-- RFN 
+# Requisitos funcionais
 
-<br>
+RF 01 - O sistema deve permitir que lojistas criem contas usando CNPJ.<br>
+RF 02 - O sistema deve permitir que qualquer lojista possa cadastrar novos clientes inadimplentes.<br>
+RF 03 - O sistema deve permitir que os clientes verifiquem sua inadimplência.<br>
+RF 04 - O sistema deve permitir que lojistas verifiquem a inadimplência de seus clientes.<br>
+RF 05 - O sistema deve implementar as regras de cobrança definidas pelo lojista.<br>
+RF 06 - O sistema deve disponibilizar uma lista com as notificações para o lojista.<br>
+RF 07 - O sistema deve notificar o lojista diariamente sobre clientes que quitaram suas dívidas.<br>
+RF 08 - O sistema deve disponibilizar múltiplas formas de pagamento para a quitação das dívidas.<br>
 
-# Requisitos Funcionais
+# Requisitos não funcionais
+
+RNF 01 - O sistema deve redirecionar o cliente para a tela de pagamento da empresa 'PagHiper' após clicar em uma forma de pagamento.<br>
+RNF 02 - O sisitema deve responder em no maximo 3 segundos na tela de listagem de clientes inadimplentes para uma melhor experiencia e fluides na navegação.<br>
+RNF 03 - O sistema deve organizar os clientes inadimplentes em ordem Descrescente para facilitar a escolha a analise de maiores devedores.<br>
+RNF 04 - Durante a criação de uma conta o sisitema deve somente permitir senhas que se enquadrem na normativa do NIST Special Publication 800-63B.<br>
