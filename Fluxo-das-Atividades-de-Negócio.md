@@ -1,7 +1,7 @@
 # Cadastrar Cliente<br>
 ![engenhariaDeSoftware_Fluxos-cadastrar cliente drawio](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/bc8e9c0a-8119-46f6-9dee-4c7da3e4bd45)
 <br>
-# Cliente Checa Adimplência<br>
+# Cliente Checa Inadimplência<br>
 ![engenhariaDeSoftware_Fluxos-checar adimplencia - cliente drawio](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/868fd0f0-302f-4416-838b-ab29a41a2816)
 <br>
 # Lojista Checa Adimplência do Cliente<br>
