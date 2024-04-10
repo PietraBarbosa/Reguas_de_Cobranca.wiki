@@ -5,9 +5,12 @@ RF 02 - O sistema deve permitir que qualquer lojista possa cadastrar novos clien
 RF 03 - O sistema deve permitir que os clientes verifiquem sua inadimplência.<br>
 RF 04 - O sistema deve permitir que lojistas verifiquem a inadimplência de seus clientes.<br>
 RF 05 - O sistema deve implementar as regras de cobrança definidas pelo lojista.<br>
-RF 06 - O sistema deve disponibilizar uma lista com as notificações para o lojista.<br>
-RF 07 - O sistema deve notificar o lojista diariamente sobre clientes que quitaram suas dívidas.<br>
-RF 08 - O sistema deve disponibilizar múltiplas formas de pagamento para a quitação das dívidas.<br>
+RF 06 - O sistema deve permitir que o cliente inadimplemente pague sua divida.<br>
+RF 07 - O sistema deve disponibilizar uma lista com as notificações para o lojista.<br>
+RF 08 - O sistema deve notificar o cliente com a cobrança.<br>
+RF 09 - O sistema deve notificar o lojista diariamente sobre clientes que quitaram suas dívidas.<br>
+RF 10 - O sistema deve disponibilizar múltiplas formas de pagamento para a quitação das dívidas.<br>
+RF 11 - O sistema deve disponibilizar relatórios para a loja.<br>
 
 # Requisitos não funcionais
 
