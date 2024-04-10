@@ -1,4 +1,4 @@
-## Casos de uso
+## Relacionamento dos casos de uso
 
 ![DiagramaDeCasosDeUso](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/70642432/8ca9c7ee-1fa4-4549-8345-fa24bd73323b)
 
