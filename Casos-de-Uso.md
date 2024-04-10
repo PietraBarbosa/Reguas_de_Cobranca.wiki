@@ -1,61 +1,7 @@
-# Cadastrar Cliente
+## Casos de uso
 
-| Identificação  | Realizar Cadastro |
-| -------------  | ------------- |
-| Função         | Realizar Cadastro do Cliente no Sistema |
-| Atores         | Administrador da Loja  |
-| Pré-condição   | Não há  |
-| Pós-condição   | Armazenar os dados pessoais do usuário, assim como suas dívidas |
-| Fluxo principal| 1. O cliente/usuário é cadastrado no sistema, pois fez uma compra parcelada <br> 2. O sistema pede informações necessárias como Nome Completo, CPF, Data de Nascimento, Valor da Dívida <br> 3. O Administrador da Loja insere as informações obrigatórias <br> 4. O sistema insere todas estas informações no banco de dados e armazena elas|
+![DiagramaDeCasosDeUso](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/70642432/8ca9c7ee-1fa4-4549-8345-fa24bd73323b)
 
-# Checar a Adimplência do Cliente
+## Tabela de rastreabilidade
 
-| Identificação  | Checar a Adimplência do Cliente |
-| -------------  | ------------- |
-| Função         | Verificar dívida e quantos dias em atraso |
-| Atores         | Administrador da Loja e o Próprio Cliente |
-| Pré-condição   | Ser cadastrado no sistema e ter parcelas em aberto |
-| Pós-condição   | Caso caia em teste de régua, o cliente é notificado  |
-| Fluxo principal Cliente| 1- O cliente faz o login <br> 2- O cliente clica na página "Meu Contrato" |
-| Fluxo principal Administrador da loja | 1- O administrador vai na página "Contratos"(lista) e seleciona qual contrato ele gostaria de checar| 
-
-# Gerar Relatório de Clientes Inadimplentes
-
-| Identificação  | Gerar Relatório de Clientes Inadimplentes |
-| -------------  | ------------- |
-| Função         | O administrador da loja, poderá gerar um relatório de todas as pessoas que estão devendo |
-| Atores         | Administrador da Loja |
-| Pré-condição   | Não há |
-| Pós-condição   | Gera um relatório em CSV com todos os clientes inadimplentes  |
-| Fluxo principal| 1- Lojista entra na página de "Contratos" e seleciona o botão "Exportar Inadimplentes" <br> 2- O documento é baixado em CSV no computador do Lojista  |
-
-# Criar Réguas de Cobrança
-
-| Identificação  | Criar Réguas de Cobrança |
-| -------------  | ------------- |
-| Função         | Criar os testes e condições para casos de dívidas |
-| Atores         | Administrador da Loja |
-| Pré-condição   | Não há |
-| Pós-condição   | Depois de criada a régua pode ser utilizada para verificar clientes inadimplentes |
-| Fluxo principal| 1- O administrador da loja entra na página "Réguas" e clica em criar/editar uma régua <br> 2- Na página de régua o mesmo preencherá formulários, referente aos estágios e casos de teste <br> 3- Uma vez preenchida a régua o lojista clica no botão "Salvar" |
-
-
-# Notificar Lojista
-
-| Identificação  | Notificar Lojista |
-| -------------  | ------------- |
-| Função         | Notificar o Lojista caso o cliente tenha feito o pagamento da dívida |
-| Atores         | Sistema  |
-| Pré-condição   | Necessário o cliente ter pago a dívida  |
-| Pós-condição   | Não há  |
-| Fluxo principal| 1- Caso o worker pegue um novo caso de adimplência, ele irá marcar uma data de baixa <br> 2- Em uma régua de notificação, caso seja identificado que houve uma baixa no dia que está rodando, a Hefesto enviará para uma fila que gera um relatório com todos os clientes que realizaram o pagamento de ontem para hoje <br> 3- Após terminar todos os contratos da fila, ele irá enviar um email para o Lojista, contendo um relatório |
-
-# Gerar Boleto/PIX/QRCODE
-
-| Identificação  | Gerar Boleto/PIX/QRCODE |
-| -------------  | ------------- |
-| Função         | Gerar formas de pagamento da dívida |
-| Atores         | Sistema  |
-| Pré-condição   | Existir alguma dívida em aberto  |
-| Pós-condição   | Confirmação do pagamento e notificação ao Lojista  |
-| Fluxo principal| 1- Um worker irá identificar as parcelas em aberto diariamente <br> 2- Gera a forma de pagamento delas <br> 3- Salva  a referência do S3 no banco de dados |
+![TabelaDeRastreabilidade](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/70642432/c45d3f1b-17eb-4828-8685-af4cfcdbff9b)
