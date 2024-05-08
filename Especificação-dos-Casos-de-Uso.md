@@ -34,19 +34,9 @@
 | Fluxo alternativo  | Não possui |
 | Fluxo Exceção    | Não possui |
 
-# Gerar Relatório de Clientes Inadimplentes
-
-| Identificação  | Gerar Relatório de Clientes Inadimplentes |
-| -------------  | ------------- |
-| Função         | O administrador da loja, poderá gerar um relatório de todas as pessoas que estão devendo |
-| Atores         | Administrador da Loja |
-| Pré-condição   | Não há |
-| Pós-condição   | Gera um relatório em CSV com todos os clientes inadimplentes  |
-| Fluxo principal| 1- Lojista entra na página de "Contratos" e seleciona o botão "Exportar Inadimplentes" <br> 2- O documento é baixado em CSV no computador do Lojista  |
-
 # Criar Réguas de Cobrança
 
-| Identificação  | Criar Réguas de Cobrança |
+| Identificação  | UC-4 Criar Réguas de Cobrança |
 | -------------  | ------------- |
 | Função         | Criar os testes e condições para casos de dívidas |
 | Atores         | Administrador da Loja |
@@ -56,7 +46,7 @@
 
 # Pagar Dívida
 
-| Identificação  | UC-06 - Pagar Dívida |
+| Identificação  | UC-05 - Pagar Dívida |
 | -------------  | ------------- |
 | Função         | Cliente realiza o pagamento da dívida em aberto  |
 | Atores         | Cliente da Loja  |
@@ -68,7 +58,7 @@
 
 # Listar Notificações
 
-| Identificação  | UC07 - Listar Notificações |
+| Identificação  | UC06 - Listar Notificações |
 | -------------  | ------------- |
 | Função         | Disponibilizar notificação de pagamento com sucesso ao cliente e ao lojista |
 | Atores         | Loja e Cliente da Loja |
@@ -78,12 +68,26 @@
 | Fluxo alternativo| Não há fluxo alternativo|
 |Fluxo Exceção| 1. Sistema não identificou o pagamento realizado pelo cliente, neste caso não houve o envio de confirmação ao Cliente pelo sistema e será necessário o Cliente entrar em contato com a loja.|
 
-# Gerar Boleto/PIX/QRCODE
+# Disponibilizar formas de pagamento
 
-| Identificação  | Gerar Boleto/PIX/QRCODE |
+| Identificação  | UC-07 - Disponibilizar formas de pagamento |
 | -------------  | ------------- |
-| Função         | Gerar formas de pagamento da dívida |
-| Atores         | Sistema  |
-| Pré-condição   | Existir alguma dívida em aberto  |
-| Pós-condição   | Confirmação do pagamento e notificação ao Lojista  |
-| Fluxo principal| 1- Um worker irá identificar as parcelas em aberto diariamente <br> 2- Gera a forma de pagamento delas <br> 3- Salva  a referência do S3 no banco de dados |
+| Função         | Gerar boleto ou qrcode e disponibilizar na página de pagamento de cada cliente |
+| Atores         | Loja |
+| Pré-condição   | 1- Cliente ser cadastrado<br>2- Cliente já ter passado por uma régua de cobrança<br>3- Cliente ter uma dívida identificada<br>4- Administrador da loja estar logado<br>5- Usuário logado ter permissão de admin |
+| Pós-condição   | Hefesto deve disponibilizar o pagamento dentro das informações do usuário  |
+| Fluxo principal | 1- Administrador da Loja acessa a página de clientes<br>2- Hefesto carrega uma lista de cliente<br>3- Administrador da loja acessa o cliente especifico que deseja gerar o pagamento<br>4- Hefesto carrega as informações desse cliente junto com possíveis ações<br>5- Administrador da loja clica em gerar pagamento<br>6- Hefesto carrega as parcelas em atraso<br>7- Administrador da loja seleciona as parcelas e gera o pagamento<br>8- Hefesto utilizará de um software parceiro para gerar o boleto ou QRCode<br>9- Administrador da loja é notificado |
+| Fluxo Alternativo | - Não possui um fluxo alternativo |
+| Fluxo Exceção | 1- No passo em que o administrador da loja vai gerar o pagamento, caso não tenha parcelas disponíveis, Hefesto comunicará ao Administrador da Loja que não foi identificado nenhum atraso, e solicitará para que o Administrador rode a régua novamente. Caso o usuário esteja realmente com atraso dentro das condições da régua, a dívida dele será identificada. <br> 2- No passo da geração do pagamento em que o Hefesto irá se comunicar com um software parceiro, caso aconteça algum erro na geração do boleto, o Administrador da loja será notificado e deverá entrar em contato com o time de suporte do Hefesto |
+
+# Gerar Relatório de Clientes Inadimplentes
+
+| Identificação  | UC-09 Gerar Relatório de Clientes Inadimplentes |
+| -------------  | ------------- |
+| Função         | Gerar Relatório de cliente adimplentes e inadimplentes |
+| Atores         | Loja |
+| Pré-condição   | 1- Administrador da loja estar logado<br>2- Usuário ter permissão de admin<br>3- Loja ter clientes com dividas|
+| Pós-condição   | Não possui uma pós-condição  |
+| Fluxo principal| 1- Administrador da Loja acessa a página de clientes<br>2- Hefesto carrega uma lista de cliente<br>3- Administrador da Loja clica no botão “Gerar Relatório”<br>4- Hefesto deverá gerar um relatório contendo todas as informações relevantes de clientes e iniciar o Download na máquina no Usuário<br>5- Administrador da loja verifica se o download foi feito com sucesso |
+| Fluxo Alternativo | - Não possui um fluxo alternativo |
+| Fluxo Exceção | No passo de geração de relatório, caso a geração ou o download o relatório não tenha ocorrido com sucesso, Hefesto retornará uma mensagem informando o Usuário, e pedindo para que entre em contato com o time de suporte |
