@@ -63,8 +63,7 @@
 | Atores         | Loja e Cliente da Loja  |
 | Pré-condição   | Ter sido realizado o pagamento com sucesso de uma dívida em aberto.  |
 | Pós-condição   | Baixa da dívida no sistema. |
-| Fluxo principal| 1.	Sistema identifica o pagamento realizado pelo cliente e notifica ao Cliente e Loja de que o pagamento foi realizado.<br>
-2.	Cliente e Loja visualizam notificação de confirmação de pagamento. |
+| Fluxo principal| 1.	Sistema identifica o pagamento realizado pelo cliente e notifica ao Cliente e Loja de que o pagamento foi realizado.<br>2.	Cliente e Loja visualizam notificação de confirmação de pagamento. |
 
 # Gerar Boleto/PIX/QRCODE
 
