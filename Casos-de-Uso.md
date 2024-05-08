@@ -5,4 +5,4 @@
 
 ## Tabela de rastreabilidade
 
-![TabelaDeRastreabilidade](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/70642432/c45d3f1b-17eb-4828-8685-af4cfcdbff9b)
+![TabelaRastreabilidade](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/80859794/4d7bf60e-9b2c-4d7e-a4cd-a320ad00b87f)
