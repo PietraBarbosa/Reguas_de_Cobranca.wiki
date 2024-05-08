@@ -1,6 +1,6 @@
 # Cadastrar Cliente
 
-| Identificação  | UC 01 – Criar conta de lojista |
+| Identificação  | UC-01 – Criar conta de lojista |
 | -------------  | ------------- |
 | Função         | Cadastrar a conta da loja no sistema |
 | Atores         | Loja  |
@@ -12,7 +12,7 @@
 
 # Cadastrar Cliente
 
-| Identificação  | UC 02 – Cadastrar cliente inadimplente |
+| Identificação  | UC-02 – Cadastrar cliente inadimplente |
 | -------------  | ------------- |
 | Função         | Cadastra clientes que não estão com seus pagamentos em dia com a loja |
 | Atores         | Cliente da Loja e Loja  |
@@ -24,7 +24,7 @@
 
 # Checar a Adimplência do Cliente
 
-| Identificação  | UC 03 – Verificar inadimplência |
+| Identificação  | UC-03 – Verificar inadimplência |
 | -------------  | ------------- |
 | Função         | Permite que tanto o cliente quanto Loja possam consultar seus clientes |
 | Atores         | Cliente da Loja e Loja |
@@ -36,7 +36,7 @@
 
 # Criar Réguas de Cobrança
 
-| Identificação  | UC-4 Criar Réguas de Cobrança |
+| Identificação  | UC-04 Criar Réguas de Cobrança |
 | -------------  | ------------- |
 | Função         | Criar os testes e condições para casos de dívidas |
 | Atores         | Administrador da Loja |
@@ -58,7 +58,7 @@
 
 # Listar Notificações
 
-| Identificação  | UC06 - Listar Notificações |
+| Identificação  | UC-06 - Listar Notificações |
 | -------------  | ------------- |
 | Função         | Disponibilizar notificação de pagamento com sucesso ao cliente e ao lojista |
 | Atores         | Loja e Cliente da Loja |
@@ -82,7 +82,7 @@
 
 # Gerar Relatório de Clientes Inadimplentes
 
-| Identificação  | UC-09 Gerar Relatório de Clientes Inadimplentes |
+| Identificação  | UC-08 Gerar Relatório de Clientes Inadimplentes |
 | -------------  | ------------- |
 | Função         | Gerar Relatório de cliente adimplentes e inadimplentes |
 | Atores         | Loja |
