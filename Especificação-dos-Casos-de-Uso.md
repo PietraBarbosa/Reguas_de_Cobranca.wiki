@@ -1,23 +1,26 @@
 # Cadastrar Cliente
 
-| Identificação  | Realizar Cadastro |
+| Identificação  | UC 02 – Cadastrar cliente inadimplente |
 | -------------  | ------------- |
-| Função         | Realizar Cadastro do Cliente no Sistema |
-| Atores         | Administrador da Loja  |
-| Pré-condição   | Não há  |
-| Pós-condição   | Armazenar os dados pessoais do usuário, assim como suas dívidas |
-| Fluxo principal| 1. O cliente/usuário é cadastrado no sistema, pois fez uma compra parcelada <br> 2. O sistema pede informações necessárias como Nome Completo, CPF, Data de Nascimento, Valor da Dívida <br> 3. O Administrador da Loja insere as informações obrigatórias <br> 4. O sistema insere todas estas informações no banco de dados e armazena elas|
+| Função         | Cadastra clientes que não estão com seus pagamentos em dia com a loja |
+| Atores         | Cliente da Loja e Loja  |
+| Pré-condição   | 1. O cliente deve estar inadimplente <br></br>2. O Loja possua os dados do cliente  |
+| Pós-condição   | Não possui |
+| Fluxo principal| 1. Loja preenche o formulário de cadastro de cliente inadimplente com os dados do cliente<br>2. O sistema valida as informações fornecidas<br>3. A loja pressiona o botão de cadastro<br>4. O sistema salva as informações cadastradas|
+| Fluxo alternativo  | Não possui |
+| Fluxo Exceção    | Não possui |
 
 # Checar a Adimplência do Cliente
 
-| Identificação  | Checar a Adimplência do Cliente |
+| Identificação  | UC 03 – Verificar inadimplência |
 | -------------  | ------------- |
-| Função         | Verificar dívida e quantos dias em atraso |
-| Atores         | Administrador da Loja e o Próprio Cliente |
-| Pré-condição   | Ser cadastrado no sistema e ter parcelas em aberto |
-| Pós-condição   | Caso caia em teste de régua, o cliente é notificado  |
-| Fluxo principal Cliente| 1- O cliente faz o login <br> 2- O cliente clica na página "Meu Contrato" |
-| Fluxo principal Administrador da loja | 1- O administrador vai na página "Contratos"(lista) e seleciona qual contrato ele gostaria de checar| 
+| Função         | Permite que tanto o cliente quanto Loja possam consultar seus clientes |
+| Atores         | Cliente da Loja e Loja |
+| Pré-condição   | Cliente e Loja devem estar logados no sistema |
+| Pós-condição   | Não possui |
+| Fluxo principal | 1. A loja pede as informações de clientes inadimplentes<br>2. O sistema busca e apresenta a lista de cliente inadimplentes para a loja<br>3. A loja acessa um cliente em especifico<br>4. O sistema busca os detalhes do cliente e apresenta para a loja| 
+| Fluxo alternativo  | Não possui |
+| Fluxo Exceção    | Não possui |
 
 # Gerar Relatório de Clientes Inadimplentes
 
