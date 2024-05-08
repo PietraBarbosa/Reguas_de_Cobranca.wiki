@@ -55,15 +55,16 @@
 | Fluxo principal| 1- O administrador da loja entra na página "Réguas" e clica em criar/editar uma régua <br> 2- Na página de régua o mesmo preencherá formulários, referente aos estágios e casos de teste <br> 3- Uma vez preenchida a régua o lojista clica no botão "Salvar" |
 
 
-# Notificar Lojista
+# Listar Notificações
 
-| Identificação  | Notificar Lojista |
+| Identificação  | UC07 - Listar Notificações |
 | -------------  | ------------- |
-| Função         | Notificar o Lojista caso o cliente tenha feito o pagamento da dívida |
-| Atores         | Sistema  |
-| Pré-condição   | Necessário o cliente ter pago a dívida  |
-| Pós-condição   | Não há  |
-| Fluxo principal| 1- Caso o worker pegue um novo caso de adimplência, ele irá marcar uma data de baixa <br> 2- Em uma régua de notificação, caso seja identificado que houve uma baixa no dia que está rodando, a Hefesto enviará para uma fila que gera um relatório com todos os clientes que realizaram o pagamento de ontem para hoje <br> 3- Após terminar todos os contratos da fila, ele irá enviar um email para o Lojista, contendo um relatório |
+| Função         | Disponibilizar notificação de pagamento com sucesso ao cliente e ao lojista |
+| Atores         | Loja e Cliente da Loja  |
+| Pré-condição   | Ter sido realizado o pagamento com sucesso de uma dívida em aberto.  |
+| Pós-condição   | Baixa da dívida no sistema. |
+| Fluxo principal| 1.	Sistema identifica o pagamento realizado pelo cliente e notifica ao Cliente e Loja de que o pagamento foi realizado.<br>
+2.	Cliente e Loja visualizam notificação de confirmação de pagamento. |
 
 # Gerar Boleto/PIX/QRCODE
 
