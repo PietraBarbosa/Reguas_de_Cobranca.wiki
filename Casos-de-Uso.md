@@ -1,6 +1,6 @@
 ## Relacionamento dos casos de uso
 
-![cliente_loja](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/92554491/a24a0cbf-095b-4001-add2-20c5fce20bbd)
+![cliente_loja](https://github.com/PietraBarbosa/Reguas_de_Cobranca/assets/80859794/0aae7994-7bb5-469c-a2b6-8a58345998e9)
 
 
 ## Tabela de rastreabilidade
