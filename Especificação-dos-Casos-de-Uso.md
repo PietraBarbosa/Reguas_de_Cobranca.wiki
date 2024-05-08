@@ -1,5 +1,17 @@
 # Cadastrar Cliente
 
+| Identificação  | UC 01 – Criar conta de lojista |
+| -------------  | ------------- |
+| Função         | Cadastrar a conta da loja no sistema |
+| Atores         | Loja  |
+| Pré-condição   | 1. A loja não deve ter uma conta criada ainda<br>2. A Loja precisa ter um CNPJ |
+| Pós-condição   | Não possui |
+| Fluxo principal| 1. A loja preenche as informações da loja no formulário<br>2. O sistema valida as informações fornecidas<br>3. A loja envia a solicitação de criação de conta<br>4. O sistema salva as informações cadastradas|
+| Fluxo alternativo  | Não possui |
+| Fluxo Exceção    | Não possui |
+
+# Cadastrar Cliente
+
 | Identificação  | UC 02 – Cadastrar cliente inadimplente |
 | -------------  | ------------- |
 | Função         | Cadastra clientes que não estão com seus pagamentos em dia com a loja |
